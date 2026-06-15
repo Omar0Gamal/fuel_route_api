@@ -1,0 +1,11 @@
+@reference "tailwindcss";
+
+/* App-wide custom utility styles can go here */
+
+.glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-slate-700/50 shadow-2xl;
+}
+
+.emerald-glow {
+  @apply shadow-[0_0_20px_rgba(16,185,129,0.2)];
+}
